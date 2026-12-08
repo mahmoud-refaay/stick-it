@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stick It — Sticky Notes</title>
+</head>
+<body>
+
+  <header>
+    <h1>Stick It</h1>
+    <p>Simple Sticky Notes &amp; Checklists</p>
+
+    <nav>
+      <ul>
+        <li><a href="#board">My Notes</a></li>
+        <li><a href="#new-note">Create New Note</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+
+    <section id="board">
+      <h2>My Sticky Notes</h2>
+
+      <article>
+        <h3>HTML5 Basics</h3>
+        <p>Paper: Yellow | Pin: Yellow</p>
+        <ul>
+          <li><label><input type="checkbox" checked> Semantic tags (header, main, footer)</label></li>
+          <li><label><input type="checkbox" checked> Forms and inputs</label></li>
+          <li><label><input type="checkbox"> Tables with rowspan and colspan</label></li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>MERN Stack Week 1</h3>
+        <p>Paper: Mint | Pin: Green</p>
+        <ul>
+          <li><label><input type="checkbox" checked> Git self-learning</label></li>
+          <li><label><input type="checkbox"> Finish all 4 HTML projects</label></li>
+          <li><label><input type="checkbox"> Prepare for CSS on Tuesday</label></li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>English Class 1</h3>
+        <p>Paper: Blue | Pin: Blue</p>
+        <ul>
+          <li><label><input type="checkbox"> Practice introduction</label></li>
+          <li><label><input type="checkbox"> Prepare 2 Truths and a Lie</label></li>
+        </ul>
+      </article>
+    </section>
+
+    <hr>
+
+    <section id="new-note">
+      <h2>New Note</h2>
+      <form action="#board" method="get">
+        <fieldset>
+          <legend>Note Content</legend>
+
+          <p>
+            <label for="note-title">Title:</label><br>
+            <input id="note-title" type="text" name="title" placeholder="e.g., CSS Basics" required>
+          </p>
+
+          <p>
+            <label for="note-items">Items (one per line):</label><br>
+            <textarea id="note-items" name="items" rows="4" placeholder="Write your tasks here..." required></textarea>
+          </p>
+
+          <fieldset>
+            <legend>Paper Color</legend>
+            <label><input type="radio" name="color" value="yellow" checked> Yellow</label>
+            <label><input type="radio" name="color" value="mint"> Mint</label>
+            <label><input type="radio" name="color" value="blue"> Blue</label>
+            <label><input type="radio" name="color" value="cream"> Cream</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Pin Color</legend>
+            <label><input type="radio" name="pin" value="yellow" checked> Yellow</label>
+            <label><input type="radio" name="pin" value="green"> Green</label>
+            <label><input type="radio" name="pin" value="blue"> Blue</label>
+            <label><input type="radio" name="pin" value="orange"> Orange</label>
+          </fieldset>
+
+          <p>
+            <button type="submit">Save Note</button>
+            <button type="reset">Clear</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>Stick It — Simple HTML5 Version (Pre-CSS)</p>
+  </footer>
+
+</body>
+</html>
