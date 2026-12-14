@@ -1,109 +1,300 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Stick It — Sticky Notes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stick It - Sticky Notes</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
   <header>
-    <h1>Stick It</h1>
-    <p>Simple Sticky Notes &amp; Checklists</p>
-
     <nav>
+      <a href="#">
+        <img src="assets/images/logo.png" alt="Stick It Logo">
+        <span>Stick It</span>
+      </a>
+
       <ul>
-        <li><a href="#board">My Notes</a></li>
-        <li><a href="#new-note">Create New Note</a></li>
+        <li>
+          <a href="#board">
+            <img src="assets/icons/notes.svg" alt="">
+            <span>My Notes</span>
+          </a>
+        </li>
+        <li>
+          <a class="btn btn-primary" href="#new-note">
+            <img src="assets/icons/plus.svg" alt="">
+            <span>New Note</span>
+          </a>
+        </li>
       </ul>
     </nav>
   </header>
 
-  <hr>
-
   <main>
 
     <section id="board">
-      <h2>My Sticky Notes</h2>
+      <h1>My Sticky Notes</h1>
 
-      <article>
-        <h3>HTML5 Basics</h3>
-        <p>Paper: Yellow | Pin: Yellow</p>
-        <ul>
-          <li><label><input type="checkbox" checked> Semantic tags (header, main, footer)</label></li>
-          <li><label><input type="checkbox" checked> Forms and inputs</label></li>
-          <li><label><input type="checkbox"> Tables with rowspan and colspan</label></li>
-        </ul>
-      </article>
+      <div class="notes-grid">
 
-      <article>
-        <h3>MERN Stack Week 1</h3>
-        <p>Paper: Mint | Pin: Green</p>
-        <ul>
-          <li><label><input type="checkbox" checked> Git self-learning</label></li>
-          <li><label><input type="checkbox"> Finish all 4 HTML projects</label></li>
-          <li><label><input type="checkbox"> Prepare for CSS on Tuesday</label></li>
-        </ul>
-      </article>
+        <article class="yellow">
+          <img src="assets/icons/pin.png" alt="">
+          <h2>HTML5 Basics</h2>
+          <ul>
+            <li>
+              <label>
+                <input type="checkbox" checked>
+                <span>Semantic tags</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" checked>
+                <span>Forms and inputs</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Tables and lists</span>
+              </label>
+            </li>
+          </ul>
+          <footer>
+            <button type="button" title="Edit">
+              <img src="assets/icons/edit.svg" alt="Edit">
+            </button>
+            <button type="button" title="Delete">
+              <img src="assets/icons/trash.svg" alt="Delete">
+            </button>
+          </footer>
+        </article>
 
-      <article>
-        <h3>English Class 1</h3>
-        <p>Paper: Blue | Pin: Blue</p>
-        <ul>
-          <li><label><input type="checkbox"> Practice introduction</label></li>
-          <li><label><input type="checkbox"> Prepare 2 Truths and a Lie</label></li>
-        </ul>
-      </article>
+        <article class="green">
+          <img src="assets/icons/pin.png" alt="">
+          <h2>CSS Basics</h2>
+          <ul>
+            <li>
+              <label>
+                <input type="checkbox" checked>
+                <span>Flexbox and CSS Grid</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Navbar and cards</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Buttons and forms</span>
+              </label>
+            </li>
+          </ul>
+          <footer>
+            <button type="button" title="Edit">
+              <img src="assets/icons/edit.svg" alt="Edit">
+            </button>
+            <button type="button" title="Delete">
+              <img src="assets/icons/trash.svg" alt="Delete">
+            </button>
+          </footer>
+        </article>
+
+        <article class="blue">
+          <img src="assets/icons/pin.png" alt="">
+          <h2>MERN Stack Week 1</h2>
+          <ul>
+            <li>
+              <label>
+                <input type="checkbox" checked>
+                <span>Git basics</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Finish Stick It page</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Push code to GitHub</span>
+              </label>
+            </li>
+          </ul>
+          <footer>
+            <button type="button" title="Edit">
+              <img src="assets/icons/edit.svg" alt="Edit">
+            </button>
+            <button type="button" title="Delete">
+              <img src="assets/icons/trash.svg" alt="Delete">
+            </button>
+          </footer>
+        </article>
+
+        <article class="beige">
+          <img src="assets/icons/pin.png" alt="">
+          <h2>Daily Study Goals</h2>
+          <ul>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Practice Flexbox</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Practice CSS Grid</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Organize project files</span>
+              </label>
+            </li>
+          </ul>
+          <footer>
+            <button type="button" title="Edit">
+              <img src="assets/icons/edit.svg" alt="Edit">
+            </button>
+            <button type="button" title="Delete">
+              <img src="assets/icons/trash.svg" alt="Delete">
+            </button>
+          </footer>
+        </article>
+
+        <article class="yellow">
+          <img src="assets/icons/pin.png" alt="">
+          <h2>English Class</h2>
+          <ul>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Practice introduction</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Learn 10 new words</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Read a short article</span>
+              </label>
+            </li>
+          </ul>
+          <footer>
+            <button type="button" title="Edit">
+              <img src="assets/icons/edit.svg" alt="Edit">
+            </button>
+            <button type="button" title="Delete">
+              <img src="assets/icons/trash.svg" alt="Delete">
+            </button>
+          </footer>
+        </article>
+
+        <article class="green">
+          <img src="assets/icons/pin.png" alt="">
+          <h2>Project Ideas</h2>
+          <ul>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Personal portfolio page</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>Simple restaurant menu</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox">
+                <span>To-do list with JS later</span>
+              </label>
+            </li>
+          </ul>
+          <footer>
+            <button type="button" title="Edit">
+              <img src="assets/icons/edit.svg" alt="Edit">
+            </button>
+            <button type="button" title="Delete">
+              <img src="assets/icons/trash.svg" alt="Delete">
+            </button>
+          </footer>
+        </article>
+
+      </div>
     </section>
 
-    <hr>
-
     <section id="new-note">
-      <h2>New Note</h2>
+      <h2>Add New Note</h2>
+
       <form action="#board" method="get">
+        <label>
+          Note Title
+          <input type="text" name="title" placeholder="Example: JS Basics" required>
+        </label>
+
+        <label>
+          Tasks (one per line)
+          <textarea name="items" rows="3" placeholder="Write your tasks here..." required></textarea>
+        </label>
+
         <fieldset>
-          <legend>Note Content</legend>
-
-          <p>
-            <label for="note-title">Title:</label><br>
-            <input id="note-title" type="text" name="title" placeholder="e.g., CSS Basics" required>
-          </p>
-
-          <p>
-            <label for="note-items">Items (one per line):</label><br>
-            <textarea id="note-items" name="items" rows="4" placeholder="Write your tasks here..." required></textarea>
-          </p>
-
-          <fieldset>
-            <legend>Paper Color</legend>
-            <label><input type="radio" name="color" value="yellow" checked> Yellow</label>
-            <label><input type="radio" name="color" value="mint"> Mint</label>
-            <label><input type="radio" name="color" value="blue"> Blue</label>
-            <label><input type="radio" name="color" value="cream"> Cream</label>
-          </fieldset>
-
-          <fieldset>
-            <legend>Pin Color</legend>
-            <label><input type="radio" name="pin" value="yellow" checked> Yellow</label>
-            <label><input type="radio" name="pin" value="green"> Green</label>
-            <label><input type="radio" name="pin" value="blue"> Blue</label>
-            <label><input type="radio" name="pin" value="orange"> Orange</label>
-          </fieldset>
-
-          <p>
-            <button type="submit">Save Note</button>
-            <button type="reset">Clear</button>
-          </p>
+          <legend>Note Color</legend>
+          <div class="color-options">
+            <label class="yellow">
+              <input type="radio" name="color" value="yellow" checked>
+              <span>Yellow</span>
+            </label>
+            <label class="green">
+              <input type="radio" name="color" value="green">
+              <span>Green</span>
+            </label>
+            <label class="blue">
+              <input type="radio" name="color" value="blue">
+              <span>Blue</span>
+            </label>
+            <label class="beige">
+              <input type="radio" name="color" value="beige">
+              <span>Beige</span>
+            </label>
+          </div>
         </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Save Note</button>
+          <button type="reset" class="btn btn-secondary">Clear</button>
+        </div>
       </form>
     </section>
 
   </main>
 
-  <hr>
-
   <footer>
-    <p>Stick It — Simple HTML5 Version (Pre-CSS)</p>
+    <p>Stick It &copy; 2026</p>
   </footer>
 
 </body>
 </html>
+
+<!-- 
+git status
+git add .
+git commit -m "Refactor Stick It with semantic HTML5, pure CSS3, and assets structure"
+git push origin main -->
